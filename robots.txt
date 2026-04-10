@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vuzz-local.github.io/chemdry-of-the-kawar-10e60/sitemap.xml
